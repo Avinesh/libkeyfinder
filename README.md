@@ -15,6 +15,7 @@ In 2020, Ibrahim handed over maintenance of libkeyfinder to the [Mixxx DJ softwa
 First, you will need to install [FFTW3](http://www.fftw.org/download.html):
 
 * Fedora: `$ sudo dnf install cmake fftw-devel catch2-devel`
+* SLES & openSUSE: `$ sudo zypper install cmake fftw3-devel Catch2-devel`
 * Debian & Ubuntu: `$ sudo apt install cmake libfftw3-dev`
 * Arch Linux: `$ sudo pacman -S cmake fftw catch2`
 * MacOS (via [Homebrew](https://brew.sh/)): `$ brew install cmake fftw catch2`
